@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compra los mejores tenis futuristas de 2026. Confort, estilo e innovación.">
+    <title>Aura X - Zapatillas Premium de Rendimiento</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="navbar">
+        <div class="logo">AURA<span>X</span></div>
+        <nav>
+            <ul>
+                <li><a href="#features">Tecnología</a></li>
+                <li><a href="#details">Detalles</a></li>
+                <li><a href="#checkout" class="btn-nav">Comprar Ahora</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">🛒</div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+
+        <div class="hero-content">
+            <span class="badge">NUEVO LANZAMIENTO</span>
+            <h1>Revoluciona tu <br><span class="highlight">Gravedad</span></h1>
+            <p>Diseñadas para el atleta del día a día. Ligereza insuperable, amortiguación responsiva y un estilo
+                inconfundible.</p>
+
+            <div class="price-container">
+                <span class="current-price">$249.00 USD</span>
+                <span class="old-price">$299.00 USD</span>
+            </div>
+
+            <div class="action-buttons">
+                <a href="#checkout" class="btn-primary">Adquirir Ahora <span class="arrow">→</span></a>
+                <a href="#features" class="btn-secondary">Saber más</a>
+            </div>
+
+            <div class="specs">
+                <div class="spec-item">
+                    <strong>205g</strong>
+                    <span>Peso ultra ligero</span>
+                </div>
+                <div class="spec-item">
+                    <strong>3D Knit</strong>
+                    <span>Malla transpirable</span>
+                </div>
+                <div class="spec-item">
+                    <strong>AeroFoam</strong>
+                    <span>Retorno de energía</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image-container">
+            <div class="backdrop-glow"></div>
+            <!-- Dynamic Shoe Image -->
+            <img src="file:///C:/Users/pablo/.gemini/antigravity/brain/b6711eb3-cc0d-460f-b813-374163b70be8/premium_sneaker_2026_1773381404132.png"
+                alt="Zapatilla Premium Aura X Levitando" class="floating-shoe" id="main-shoe">
+        </div>
+    </main>
+
+    <!-- Product Customization & Checkout Section -->
+    <section id="checkout" class="checkout-section">
+        <div class="checkout-grid">
+
+            <!-- Selection Area -->
+            <div class="product-selection glass-card">
+                <h2>Configura tu par</h2>
+
+                <div class="selection-group">
+                    <h3>Selecciona tu Talla (US)</h3>
+                    <div class="size-selector">
+                        <button class="size-btn">7</button>
+                        <button class="size-btn">8</button>
+                        <button class="size-btn active">9</button>
+                        <button class="size-btn">10</button>
+                        <button class="size-btn">11</button>
+                    </div>
+                </div>
+
+                <div class="selection-group">
+                    <h3>Colorway</h3>
+                    <div class="color-selector">
+                        <button class="color-btn active" style="--btn-color: #212529;"
+                            data-color="Phantom Black"></button>
+                        <button class="color-btn" style="--btn-color: #f8f9fa;" data-color="Arctic White"></button>
+                        <button class="color-btn" style="--btn-color: #ff3b30;" data-color="Neon Crimson"></button>
+                    </div>
+                    <span class="selected-color-text">Phantom Black</span>
+                </div>
+            </div>
+
+            <!-- Payment Area -->
+            <div class="payment-area glass-card">
+                <h2>Resumen de Compra</h2>
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Aura X Zapatillas</span>
+                        <span>$249.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Envío Exprés</span>
+                        <span>Gratis</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total (USD)</span>
+                        <span id="final-price">$249.00</span>
+                    </div>
+                </div>
+
+                <div class="payment-methods">
+                    <p class="secure-text">🔒 Elige tu método de pago</p>
+
+                    <div class="payment-tabs">
+                        <button class="pay-tab active" data-target="paypal-view">PayPal</button>
+                        <button class="pay-tab" data-target="card-view">Tarjetas Débito/Crédito</button>
+                    </div>
+
+                    <div id="paypal-view" class="payment-view active-view">
+                        <!-- PayPal SDK Container -->
+                        <div id="paypal-button-container"></div>
+                    </div>
+
+                    <div id="card-view" class="payment-view">
+                        <!-- Stripe Elements Container -->
+                        <form id="stripe-payment-form">
+                            <div id="card-element" class="stripe-card-input"></div>
+                            <button type="submit" id="submit-stripe-btn" class="btn-primary"
+                                style="width: 100%; margin-top: 15px;">Pagar Seguro <span
+                                    class="arrow">→</span></button>
+                            <div id="card-errors" role="alert"
+                                style="color: #ff3b30; font-size: 0.9rem; margin-top: 10px;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AuraX Footwear. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Success Modal (Hidden by Default) -->
+    <div id="success-modal" class="modal hidden">
+        <div class="modal-content glass-card">
+            <span class="close-btn">&times;</span>
+            <div class="success-icon">✓</div>
+            <h2>¡Pago Exitoso!</h2>
+            <p>Gracias por tu compra. Tus Aura X llegarán pronto.</p>
+            <p class="order-id">ID de Transacción: <span id="txn-id"></span></p>
+            <button class="btn-primary close-modal-btn">Seguir explorando</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- PayPal Standard SDK -->
+    <script src="https://www.paypal.com/sdk/js?client-id=test&currency=USD"></script>
+    <!-- Stripe JS SDK -->
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
